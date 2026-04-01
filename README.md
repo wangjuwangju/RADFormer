@@ -1,10 +1,11 @@
-# RADFormer
+```bash
+RADFormer
+
 Introduction
 
-This project is currently under review for ChinaMM 2026. The subsequent code will be released upon acceptance.
+**This project is currently under review for ChinaMM 2026. The subsequent code will be released upon acceptance.**
 
-
-Environment Setting
+**Environment Setting
 conda create -n RCTrans python=3.8
 conda activate RCTrans
 pip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f https://download.pytorch.org/whl/cu111/torch_stable.html
@@ -23,10 +24,10 @@ pip install setuptools==59.5.0
 pip install ccimport==0.3.7
 pip install pccm==0.3.4
 pip install timm
-Data Preparation
-python tools/create_data_nusc.py --root-path ./data/nuscenes --out-dir ./data --extra-tag nuscenes_radar --version v1.0
-Folder structure
 
+**Data Preparation
+python tools/create_data_nusc.py --root-path ./data/nuscenes --out-dir ./data --extra-tag nuscenes_radar --version v1.0
+**Folder structure
 RADFormer
 ├── projects/
 ├── mmdetection3d/
@@ -45,7 +46,7 @@ RADFormer
 
 
 
-Acknowledgements
+**Acknowledgements
 We thank these great works and open-source codebases: MMDetection3d, BEVFormer, DETR3D, PETR, StreamPETR, CMT, CenterPoint, FUTR3D.
 '''
 mAP: 0.569
@@ -53,6 +54,7 @@ mATE: 0.524
 mASE: 0.258
 mAOE: 0.363
 mAVE: 0.197
+mAAE：0.179
 NDS: 0.626
 '''
 
