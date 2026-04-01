@@ -3,7 +3,8 @@ RADFormer
 
 Introduction
 
-**This project is currently under review for ChinaMM 2026. The subsequent code will be released upon acceptance.**
+**This project is currently under review for ChinaMM 2026.
+The subsequent code will be released upon acceptance.**
 
 **Environment Setting
 conda create -n RCTrans python=3.8
