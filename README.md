@@ -3,7 +3,7 @@ RADFormer
 
 Introduction
 
-**This project is currently under review for ChinaMM 2026.
+**This project is currently under review  
 The subsequent code will be released upon acceptance.**
 
 **Environment Setting
