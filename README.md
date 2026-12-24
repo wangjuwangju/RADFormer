@@ -7,8 +7,8 @@ Introduction
 The subsequent code will be released upon acceptance.**
 
 **Environment Setting
-conda create -n RCTrans python=3.8
-conda activate RCTrans
+conda create -n RADFormer python=3.8
+conda activate RADFormer
 pip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f https://download.pytorch.org/whl/cu111/torch_stable.html
 pip install mmcv-full==1.6.0 -f https://download.openmmlab.com/mmcv/dist/cu111/torch1.10.0/index.html
 pip install flash-attn==0.2.2 --no-build-isolation
