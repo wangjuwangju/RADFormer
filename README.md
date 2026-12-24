@@ -45,6 +45,28 @@ RADFormer
 |   ├── nuscenes_radar_temporal_infos_val.pkl
 |   ├── nuscenes_radar_temporal_infos_test.pkl
 
+## Train & Inference
+Train
+```
+bash tools/dist_train.sh projects/configs/RADFormer/rcdetr_90e_256×704_swinT.py 8 --work-dir work_dirs/xxx/
+```
+Evaluation
+```
+bash tools/dist_test.sh projects/configs/RADFormer/rcdetr_90e_256×704_swinT.py ckpts/xxx.pth 8 --eval bbox
+```
+Tracking
+```
+# following the scripts of CenterPoint.
+```
+Speed
+```
+python tools/benchmark.py projects/configs/test_speed/rcdetr_90e_256×704.py --checkpoint ckpts/xxx.pth
+```
+Visualize
+```
+python tools/visualize.py
+# We also recommand to use the Visualization codes from BEVFormer, which is really nice.
+```
 
 
 **Acknowledgements
