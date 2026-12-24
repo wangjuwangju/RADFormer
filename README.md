@@ -48,11 +48,11 @@ RADFormer
 ## Train & Inference
 Train
 ```
-bash tools/dist_train.sh projects/configs/RADFormer/rcdetr_90e_256×704_swinT.py 8 --work-dir work_dirs/xxx/
+bash tools/dist_train.sh projects/configs/RADFormer/rcdetr_90e_256×704_swinT1.py 8 --work-dir work_dirs/xxx/
 ```
 Evaluation
 ```
-bash tools/dist_test.sh projects/configs/RADFormer/rcdetr_90e_256×704_swinT.py ckpts/xxx.pth 8 --eval bbox
+bash tools/dist_test.sh projects/configs/RADFormer/rcdetr_90e_256×704_swinT1.py ckpts/xxx.pth 8 --eval bbox
 ```
 Tracking
 ```
@@ -65,8 +65,14 @@ python tools/benchmark.py projects/configs/test_speed/rcdetr_90e_256×704.py --c
 Visualize
 ```
 python tools/visualize.py
-# We also recommand to use the Visualization codes from BEVFormer, which is really nice.
 ```
+We provide the trained model weights of RADFormer for evaluation and reproduction of our experimental results.
+
+| Model | Backbone | Dataset | Download | Extraction Code |
+|-------|----------|---------|----------|-----------------|
+| RADFormer | Swin-T | nuScenes | [Baidu Netdisk] | swintAA.pth
+Link: https://pan.baidu.com/s/17LgqazJimfp9gu6ZRCtAqg?pwd=yvft
+Extraction code: yvft
 
 
 **Acknowledgements
